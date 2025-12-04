@@ -1,0 +1,24 @@
+{
+  "name": "resume-renderer",
+  "version": "1.0.0",
+  "description": "CLI helper for converting HTML resumes into polished PDFs with Puppeteer",
+  "main": "src/render-pdf.js",
+  "type": "module",
+  "bin": {
+    "resume-render": "bin/resume-render.mjs"
+  },
+  "scripts": {
+    "render": "node bin/resume-render.mjs"
+  },
+  "keywords": [
+    "resume",
+    "pdf",
+    "puppeteer",
+    "render"
+  ],
+  "author": "Ryan Bartell",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.32.0"
+  }
+}
